@@ -1,0 +1,18 @@
+{
+  "name": "Demo Mod",
+  "version": "1.0.0",
+  "description": "A comprehensive demo mod showcasing all available Lua API features for the Ugaris Client. Use #demo in chat to see available commands.",
+  "author": "Ugaris Team",
+  "authorUrl": "https://github.com/ugaris",
+  "type": "lua",
+  "files": [
+    {
+      "name": "init.lua",
+      "path": "src/init.lua",
+      "targetPath": "mods/demo"
+    }
+  ],
+  "tags": ["demo", "utility", "ui", "example"],
+  "homepage": "https://github.com/ugaris/ugaris-demo-mod",
+  "branch": "main"
+}
