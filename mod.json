@@ -8,8 +8,7 @@
   "files": [
     {
       "name": "init.lua",
-      "path": "src/init.lua",
-      "targetPath": "mods/demo"
+      "path": "src/init.lua"
     }
   ],
   "tags": ["demo", "utility", "ui", "example"],
