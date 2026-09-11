@@ -1,6 +1,6 @@
 {
   "name": "Demo Mod",
-  "version": "1.0.1",
+  "version": "1.0.2",
   "description": "A comprehensive demo mod showcasing all available Lua API features for the Ugaris Client. Use #demo in chat to see available commands.",
   "author": "Ugaris Team",
   "authorUrl": "https://github.com/ugaris",
