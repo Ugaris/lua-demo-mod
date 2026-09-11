@@ -1,3 +1,16 @@
+-- ---------------------------------------------------------------------------
+-- Settings (Options > Mods)
+--
+-- A Lua mod declares its options; the client owns the value, persists it in
+-- mods.json and mirrors it into `options`. No save code needed here.
+-- ---------------------------------------------------------------------------
+register_option{ key = "greet",   type = "toggle", label = "Greet on login", default = true }
+register_option{ key = "verbose", type = "toggle", label = "Verbose logging", default = false }
+
+register("on_option_changed", function(key, value)
+    client.note("Demo Mod: " .. key .. " is now " .. tostring(options[key]))
+end)
+
 --[[
     Comprehensive Demo Mod for Astonia Client
 
